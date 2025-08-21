@@ -1,0 +1,14 @@
+[
+    {
+        "login": "account1_login",
+        "password": "account1_password",
+        "shared_secret": "account1_shared_secret",
+        "lot_id": 123456
+    },
+    {
+        "login": "account2_login",
+        "password": "account2_password",
+        "shared_secret": "account2_shared_secret",
+        "lot_id": 123456
+    }
+]

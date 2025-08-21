@@ -2,7 +2,7 @@
 import os
 
 # FunPay API
-FUNPAY_GOLDEN_KEY = os.getenv("FUNPAY_GOLDEN_KEY", "nt6ucywqb4imyt7kyvonw6ra9kjk50xp")
+FUNPAY_GOLDEN_KEY = os.getenv("FUNPAY_GOLDEN_KEY", "your_golden_key_here")
 FUNPAY_USER_AGENT = os.getenv("FUNPAY_USER_AGENT", "your_user_agent_here")
 
 # Telegram
